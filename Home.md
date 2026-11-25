@@ -30,4 +30,4 @@ Link zum Gist: https://gist.github.com/joelkapoor720/fa5474334ef172b6ff8e70367c8
 
 ![Mein Bild](https://gist.githubusercontent.com/joelkapoor720/fa5474334ef172b6ff8e70367c8fde20/raw/bild.jpg)
 
-*Bildbeschreibung: Das ist mein lizenzfreies Bild aus der Gist-Übung.*
+*Bildbeschreibung: Das ist mein Bild aus der Gist-Übung.*
