@@ -28,5 +28,5 @@ Link zum Gist: https://gist.github.com/joelkapoor720/fa5474334ef172b6ff8e70367c8
 
 ## Bild aus dem Gist
 
-![Mein Bild](https://gist.github.com/joelkapoor720/fa5474334ef172b6ff8e70367c8fde20#file-bild.jpg)
+![Mein Bild](https://gist.githubusercontent.com/joelkapoor720/fa5474334ef172b6ff8e70367c8fde20/raw/bild.jpg)
 
